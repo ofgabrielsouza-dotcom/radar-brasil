@@ -1,14 +1,28 @@
 {
-  "as_of": "2026-12-04T10:27:10",
-  "tickers": {},
+  "as_of": "2026-12-04T19:29:17",
+  "tickers": {
+    "selic": {
+      "v": "13,75%",
+      "arr": "flat",
+      "date": "09/12/2026"
+    },
+    "ipca": {
+      "v": "4,63%",
+      "arr": "up"
+    },
+    "focus_selic": {
+      "v": "13,75%",
+      "arr": "flat"
+    }
+  },
   "metrics": {
     "m-ust": {
-      "v": "0,51%",
+      "v": "0,50%",
       "arr": "up",
       "src": "Yahoo"
     },
     "m-dxy": {
-      "v": "105,3",
+      "v": "104,9",
       "arr": "up",
       "src": "Yahoo"
     },
@@ -19,6 +33,10 @@
     }
   },
   "blocks": {
+    "infl": 1,
+    "di": 0,
+    "exp": -1,
+    "fisc": -1,
     "ext": 1,
     "comm": -1,
     "tec": -1
@@ -29,10 +47,10 @@
       "live": true,
       "adverseUp": true,
       "z": {
-        "d1": -0.09,
-        "d5": 1.87,
-        "d30": 0.33,
-        "m3": -0.73
+        "d1": -1.21,
+        "d5": 0.57,
+        "d30": -0.17,
+        "m3": -1.17
       }
     },
     {
@@ -40,10 +58,10 @@
       "live": true,
       "adverseUp": true,
       "z": {
-        "d1": 0.54,
-        "d5": 1.41,
-        "d30": 1.76,
-        "m3": 1.99
+        "d1": -0.58,
+        "d5": 0.95,
+        "d30": 1.55,
+        "m3": 1.82
       }
     },
     {
@@ -51,10 +69,10 @@
       "live": true,
       "adverseUp": true,
       "z": {
-        "d1": -0.65,
-        "d5": -0.65,
-        "d30": -1.27,
-        "m3": -1.95
+        "d1": -0.39,
+        "d5": -0.53,
+        "d30": -1.2,
+        "m3": -1.88
       }
     },
     {
@@ -62,15 +80,14 @@
       "live": true,
       "adverseUp": false,
       "z": {
-        "d1": -0.66,
-        "d5": -0.85,
-        "d30": 0.12,
-        "m3": -0.46
+        "d1": 0.0,
+        "d5": -0.82,
+        "d30": 0.27,
+        "m3": -0.48
       }
     }
   ],
   "manual_blocks": [
-    "fisc",
     "risk",
     "ativ",
     "empr",
@@ -78,12 +95,8 @@
     "flux"
   ],
   "notes": {
-    "selic_err": "Expecting value: line 1 column 1 (char 0)",
-    "usd_err": "Expecting value: line 1 column 1 (char 0)",
-    "ipca_err": "Expecting value: line 1 column 1 (char 0)",
-    "focus_selic_err": "Expecting value: line 1 column 1 (char 0)",
-    "focus_ipca_err": "Expecting value: line 1 column 1 (char 0)",
-    "fisc_err": "Expecting value: line 1 column 1 (char 0)",
+    "selic_ref": "09/12/2026",
+    "usd_err": "HTTP Error 400: Bad Request",
     "manual": "Sem feed gratuito: DI futuro, CDS/EMBI, fluxo estrangeiro, breadth setorial. Ajuste manual no radar ou conecte um provider."
   }
 }
