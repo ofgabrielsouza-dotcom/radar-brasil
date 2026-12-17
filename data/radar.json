@@ -1,11 +1,6 @@
 {
-  "as_of": "2026-12-16T20:04:35",
+  "as_of": "2026-12-17T01:38:30",
   "tickers": {
-    "selic": {
-      "v": "13,75%",
-      "arr": "flat",
-      "date": "27/01/2027"
-    },
     "ipca": {
       "v": "4,82%",
       "arr": "up"
@@ -22,12 +17,12 @@
       "src": "Yahoo"
     },
     "m-dxy": {
-      "v": "106,6",
+      "v": "106,5",
       "arr": "up",
       "src": "Yahoo"
     },
     "m-ibov": {
-      "v": "163,2k",
+      "v": "163,6k",
       "arr": "down",
       "src": "brapi"
     }
@@ -58,10 +53,10 @@
       "live": true,
       "adverseUp": true,
       "z": {
-        "d1": 2.57,
-        "d5": 2.39,
-        "d30": 1.44,
-        "m3": 2.03
+        "d1": 2.25,
+        "d5": 2.24,
+        "d30": 1.37,
+        "m3": 1.98
       }
     },
     {
@@ -69,10 +64,10 @@
       "live": true,
       "adverseUp": true,
       "z": {
-        "d1": 0.55,
-        "d5": -0.77,
-        "d30": -1.16,
-        "m3": -2.31
+        "d1": 0.65,
+        "d5": -0.73,
+        "d30": -1.14,
+        "m3": -2.29
       }
     },
     {
@@ -80,10 +75,10 @@
       "live": true,
       "adverseUp": false,
       "z": {
-        "d1": 0.25,
-        "d5": -0.66,
-        "d30": -0.63,
-        "m3": -1.52
+        "d1": 0.38,
+        "d5": -0.61,
+        "d30": -0.61,
+        "m3": -1.5
       }
     }
   ],
@@ -95,7 +90,7 @@
     "flux"
   ],
   "notes": {
-    "selic_ref": "27/01/2027",
+    "selic_err": "HTTP Error 304: Not Modified",
     "usd_err": "HTTP Error 400: Bad Request",
     "manual": "Sem feed gratuito: DI futuro, CDS/EMBI, fluxo estrangeiro, breadth setorial. Ajuste manual no radar ou conecte um provider."
   }
